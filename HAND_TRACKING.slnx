@@ -1,7 +1,0 @@
-<Solution>
-  <Configurations>
-    <Platform Name="x64" />
-    <Platform Name="x86" />
-  </Configurations>
-  <Project Path="HAND_TRACKING/HAND_TRACKING.vcxproj" Id="01a6706d-5ec6-42eb-90c8-6bb46f5311f0" />
-</Solution>
