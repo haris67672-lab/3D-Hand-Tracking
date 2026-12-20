@@ -1,0 +1,19 @@
+GHOST HAND TRACKING - GRAPH REPORT
+==================================
+
+GESTURE MAPPING:
+1 = Open Palm
+2 = Fist
+3 = Peace
+4 = Pointing
+5 = Thumbs Up
+
+ADJACENCY LIST:
+Gesture 1: No outgoing transitions
+Gesture 2: No outgoing transitions
+Gesture 3: No outgoing transitions
+Gesture 4: No outgoing transitions
+Gesture 5: No outgoing transitions
+
+BFS Traversal: 1 
+DFS Traversal: 1 
